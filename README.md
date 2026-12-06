@@ -1,29 +1,48 @@
+<h1 align="center">Hi, I'm Muhammad Faizan 👋</h1>
+<h3 align="center">AI/ML Engineer · LLM Agents · RAG & GraphRAG · Knowledge Graphs · Full-Stack AI Products</h3>
 
-<h1 align="center">Hi 👋, I'm Muhammad Faizan</h1>
-<h3 align="center">A passionate full Stack Developer</h3>
+<p align="center">
+  <a href="https://portfolio-seven-gamma-m4y4d2ktvc.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/muhammadfaizan109"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://crawlpod.com"><img src="https://img.shields.io/badge/CrawlPod-e8a33d?style=for-the-badge&logoColor=black" alt="CrawlPod"/></a>
+  <a href="https://www.npmjs.com/~mfaizanjanjua109"><img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm"/></a>
+  <a href="mailto:faizanm66112@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
-- 🌱 I’m currently learning **MERN
+I design, fine-tune and deploy scalable AI systems — LLM agents, RAG pipelines and knowledge graphs — across healthcare, telecom and infrastructure monitoring. Based in Rawalpindi / Islamabad, Pakistan. Open to freelance and full-time roles.
 
-- 👯 I’m looking to collaborate on **OpenSource Projects**
+### 🚀 Building now — CrawlPod
 
-- 👨‍💻 All of my projects are available at [https://github.com/Muhammadfaizanjanjua109](https://github.com/Muhammadfaizanjanjua109)
+[**CrawlPod**](https://crawlpod.com) helps websites get found, read and cited by AI assistants (ChatGPT, Claude, Perplexity, Gemini).
 
-- 💬 Ask me about **react, CSS Complex Designs, Eloquent Relationships**
+| Product | What it is |
+| --- | --- |
+| [`ai-visibility`](https://github.com/Muhammadfaizanjanjua109/ai-visibility) · [npm](https://www.npmjs.com/package/ai-visibility) | Open-source GEO toolkit for Node.js / Next.js: AI-crawler detection, `robots.txt` / `llms.txt` / JSON-LD generation, AI-readiness audit with CI gate, BYOK brand-visibility measurement |
+| [`ai-visibility` for Python](https://github.com/Muhammadfaizanjanjua109/ai-visibility-python) · [PyPI](https://pypi.org/project/ai-visibility/) | Python port with Django / Flask / FastAPI middleware and a CLI |
+| [WordPress plugin](https://wordpress.org/plugins/crawlpod-ai-visibility/) | AI-crawler analytics, crawler access control and `llms.txt` for WordPress |
+| [Chrome extension](https://chromewebstore.google.com/detail/pfekkipkilendeklgfifhmgijlbphmnd) | AI visibility score for any page you open |
+| [crawlpod.com/scan](https://crawlpod.com/scan) | Free AI-visibility scanner |
 
-- 📫 How to reach me **muhammadFaizanjanjua109@gmail.com**
+### 🧠 Selected work
 
-- ⚡ Fun fact **I am always ready for party**
+Full case studies with architecture diagrams are on my [portfolio](https://portfolio-seven-gamma-m4y4d2ktvc.vercel.app/#projects).
 
-<h3 align="left">Connect with me:</h3>
+- **[CuraFlow AI](https://portfolio-seven-gamma-m4y4d2ktvc.vercel.app/projects/curaflow-ai)** — agentic revenue-cycle automation that turns clinical notes into validated, ICD-10-coded insurance claims (LangGraph, BioBERT, RAG, FastAPI).
+- **[AI-Powered Network Anomaly Detection](https://portfolio-seven-gamma-m4y4d2ktvc.vercel.app/projects/network-anomaly-detection)** — LLM + RAG observability that detects, explains and streams network anomalies in real time (LLaMA + LoRA, Prometheus, Grafana, WebSockets).
+- **[OpenNMS Network Intelligence Platform](https://portfolio-seven-gamma-m4y4d2ktvc.vercel.app/projects/opennms-network-intelligence)** — real-time Neo4j knowledge graph over OpenNMS data with graph-based RCA and XGBoost failure prediction.
+- **[AI Data Ingestion & ML Pipelines](https://portfolio-seven-gamma-m4y4d2ktvc.vercel.app/projects/midchain-ai-backend)** — Python / FastAPI / PostgreSQL services for high-volume AI data ingestion and automated ML pipelines.
+- **[Lung Transplant Graft Failure Risk Prediction](https://portfolio-seven-gamma-m4y4d2ktvc.vercel.app/projects/lung-transplant-risk-prediction)** — survival-analysis system serving real-time clinical risk scores.
+- **[ToxicTrack](https://portfolio-seven-gamma-m4y4d2ktvc.vercel.app/projects/toxictrack)** — real-time hate-speech detection on ONNX-optimized transformers.
 
-<p align="left"><img width="40" height="40"  src="https://www.freepnglogos.com/uploads/whatsapp-png-image-9.png"   alt="whatsapp" /> +92 340 5966112
-<p align="left"><img width="40" height="40" src="https://www.pngitem.com/pimgs/m/118-1186500_gmail-logo-png-hd-transparent-png.png"   alt="gmail" />muhammadfaizanjanjua109@gmail.com</p>
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://materializecss.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/prplx/svg-logos/5585531d45d294869c4eaab4d7cf2e9c167710a9/svg/materialize.svg" alt="materialize" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> </p>
+### 🛠️ Stack
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=muhammadfaizanjanjua109&show_icons=true&locale=en&layout=compact" alt="muhammadfaizanjanjua109" /></p>
+- **GenAI / LLM:** LangGraph · LangChain · LangSmith · Hugging Face Transformers · LLaMA · Mistral · OpenAI · Claude · Gemini · RAG · LoRA / QLoRA
+- **ML / DL:** PyTorch · TensorFlow · scikit-learn · XGBoost · BERT / RoBERTa / BioBERT · spaCy · Whisper · OpenCV · YOLOv5
+- **Backend & data:** Python · FastAPI · TypeScript · Node.js · NestJS · PostgreSQL · MongoDB · Neo4j · vector databases · Kafka
+- **Frontend:** React · Next.js · Vue.js
+- **MLOps / cloud:** Docker · Kubernetes · AWS · GitHub Actions · ONNX Runtime · MLflow · Prometheus · Grafana
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=muhammadfaizanjanjua109&show_icons=true&locale=en" alt="muhammadfaizanjanjua109" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=muhammadfaizanjanjua109&" alt="muhammadfaizanjanjua109" /></p>
-
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Muhammadfaizanjanjua109&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Muhammadfaizanjanjua109&layout=compact&hide_border=true&theme=transparent" alt="Top languages" height="160"/>
+</p>
